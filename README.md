@@ -1,21 +1,24 @@
-> One line of code at a time. Never stop learning. There will always first time for anything we choose in life.
+# Hi, I'm Azri 👋
 
-Hello there! 👋 I'm excited to be more active and participate on this platform and showcase my expertise in Software Quality and Testing. As a passionate professional, I strive to deliver top-notch software solutions by ensuring rigorous testing and maintaining the highest quality standards. Join me on this journey as I build my work portfolio and contribute to the world of software development. Let's connect and collaborate!
+Senior QA Engineer with 10+ years of experience in:
 
-<!--
-**azrimangsor/azrimangsor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✅ Test Automation Architecture
+✅ Playwright & Cypress Framework Development
+✅ API Testing & Contract Validation
+✅ CI/CD Pipeline Integration
+✅ Quality Analytics & Dashboarding
+✅ Enterprise Software Quality Assurance
 
-Here are some ideas to get you started:
+Currently focused on building scalable automation solutions, improving engineering visibility through analytics dashboards, and driving quality practices across global teams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-Appretiate all the support. TQ 😄
+## Current Interests
+
+- Playwright Test Architecture
+- AI-Assisted Test Automation
+- Enterprise QA Analytics
+- Test Data Strategy
+- Continuous Quality Engineering
+
+Let's connect and collaborate!
 
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/yellow_img.png)](https://www.buymeacoffee.com/azrimangsor)
